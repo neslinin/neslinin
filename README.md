@@ -1,6 +1,6 @@
 <!-- Header: animated wave in night-sky colors -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=200&section=header&text=Neslihan%20%C5%9Eenay&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Oracle%20%26%20PL%2FSQL%20Developer%20%C2%B7%20AI%20Engineer%20%C2%B7%20LLM%20Evaluation&descSize=16&descAlignY=58&animation=fadeIn" alt="header" />
+  <img src="header.svg" width="100%" alt="header" />
 </p>
 
 <!-- Typing line -->
@@ -54,5 +54,5 @@ END of hidden section -->
 
 <!-- Footer wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:302b63,100:0f0c29&height=110&section=footer" alt="footer" />
+  <img src="footer.svg" width="100%" alt="footer" />
 </p>
